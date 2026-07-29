@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sysdrive</title>
+    <meta name="description" content="Sysdrive é um sistema de gestão empresarial (ERP) em nuvem. Esta página descreve o aplicativo e como ele utiliza permissões da conta Google (Gmail e Google Drive) no módulo de vistoria de veículos." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://legal.sysdrive.com.br/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://legal.sysdrive.com.br/" />
+    <meta property="og:title" content="Sysdrive" />
+    <meta property="og:description" content="Sistema de gestão empresarial (ERP) em nuvem — descrição do aplicativo e do uso de permissões da conta Google." />
+    <meta property="og:locale" content="pt_BR" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563EB'/%3E%3Cstop offset='1' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='6' y='6' width='8' height='8' rx='2' fill='white'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2' fill='white'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2' fill='white'/%3E%3Crect x='18' y='18' width='8' height='8' rx='2' fill='white'/%3E%3C/svg%3E" />
+
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="inner">
+        <a class="brand" href="/">
+          <span class="mark"><img src="/assets/sysdrive-mark.png" alt="" /></span>
+          <span class="text">Sysdrive</span>
+        </a>
+        <a class="back" href="https://sysdrive.com.br">Ir para sysdrive.com.br &rarr;</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="page-head">
+          <span class="eyebrow">Aplicativo</span>
+          <h1>Sysdrive</h1>
+          <p class="subtitle">
+            Sistema de gestão empresarial (ERP) em nuvem, acessado pelo navegador.
+          </p>
+        </div>
+
+        <section class="card">
+          <h2>O que é o Sysdrive</h2>
+          <p>
+            O <strong>Sysdrive</strong> é uma plataforma web de gestão empresarial (ERP)
+            desenvolvida pela <strong>Sysdrive Tecnologia da Informação LTDA</strong>. Em um
+            único sistema, acessado pelo navegador, empresas controlam financeiro, comercial
+            (CRM), jurídico, atendimento ao cliente e a operação de vistoria de veículos
+            (módulo de Checking) — substituindo planilhas e sistemas separados por uma
+            plataforma integrada.
+          </p>
+
+          <h2>Integração com a conta Google</h2>
+          <p>
+            Dentro do módulo de <strong>Checking</strong> (vistoria de veículos), o usuário pode,
+            de forma <strong>opcional</strong>, conectar sua própria conta Google ao Sysdrive.
+            Essa conexão serve exclusivamente para automatizar, a partir da conta do próprio
+            usuário, o <strong>envio de e-mails</strong> e o <strong>armazenamento de documentos</strong>
+            relacionados às vistorias realizadas no sistema. A conexão só acontece após o usuário
+            autorizar explicitamente na tela de consentimento do Google.
+          </p>
+
+          <h2>Permissões (escopos) solicitadas e por quê</h2>
+          <div class="scopes">
+            <div class="scope">
+              <span class="code">gmail.send</span>
+              <div class="desc">
+                Enviar e-mails de vistoria (ex.: laudo, confirmação de agendamento) a partir da
+                conta Google do próprio usuário, para os destinatários que ele define no sistema.
+                Não lemos, sincronizamos nem acessamos a caixa de entrada.
+              </div>
+            </div>
+            <div class="scope">
+              <span class="code">drive.file</span>
+              <div class="desc">
+                Criar uma pasta “Sysdrive Checkings” no Google Drive do usuário e armazenar nela
+                apenas os arquivos gerados pelo próprio Sysdrive (fotos, laudos, documentos das
+                vistorias). Este escopo restrito não dá acesso ao restante do Drive.
+              </div>
+            </div>
+            <div class="scope">
+              <span class="code">openid &nbsp;·&nbsp; email</span>
+              <div class="desc">
+                Identificar qual conta Google está conectada, para exibir essa informação ao
+                usuário dentro do sistema.
+              </div>
+            </div>
+          </div>
+
+          <h2>O que o Sysdrive não faz</h2>
+          <ul>
+            <li>Não lê, sincroniza ou monitora a caixa de entrada do Gmail;</li>
+            <li>Não acessa arquivos do Google Drive fora da pasta criada pelo próprio Sysdrive;</li>
+            <li>Não compartilha, vende ou usa dados obtidos via APIs do Google para publicidade;</li>
+            <li>Não usa esses dados para treinar modelos de inteligência artificial de uso geral.</li>
+          </ul>
+
+          <h2>Segurança e controle do usuário</h2>
+          <p>
+            O token de atualização (refresh token) da conta Google é armazenado de forma
+            criptografada (AES-256-GCM) e usado apenas para as ações descritas acima. O usuário
+            pode desconectar a conta a qualquer momento no próprio sistema, ou revogar o acesso
+            diretamente em
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">myaccount.google.com/permissions</a>.
+          </p>
+          <p>
+            O uso e a transferência de informações recebidas das APIs do Google aderem à
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Política de Dados do Usuário dos Serviços de API do Google</a>,
+            incluindo os requisitos de Uso Limitado (Limited Use).
+          </p>
+
+          <h2>Mais informações</h2>
+          <p>
+            Consulte a nossa <a href="/politica-de-privacidade.html">Política de Privacidade</a>
+            para detalhes completos sobre o tratamento de dados pessoais, ou entre em contato pelo
+            e-mail <a href="mailto:contato@sysdrive.com.br">contato@sysdrive.com.br</a>.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="inner">
+        <div class="links">
+          <a href="/politica-de-privacidade.html">Política de Privacidade</a>
+          <a href="https://sysdrive.com.br">Site principal</a>
+          <a href="mailto:contato@sysdrive.com.br">contato@sysdrive.com.br</a>
+        </div>
+        <div class="legal">
+          Sysdrive Tecnologia da Informação LTDA · CNPJ 52.298.915/0001-29 ·
+          QD Samambaia QR 106 CJ 15-A LT 1 AP 1202, Samambaia Sul, Brasília/DF, CEP 72302-116<br />
+          &copy; 2026 Sysdrive. Todos os direitos reservados.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
